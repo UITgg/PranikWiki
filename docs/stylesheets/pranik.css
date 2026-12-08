@@ -1,0 +1,190 @@
+[data-md-color-scheme="slate"] {
+    color-scheme: dark;
+    --md-default-bg-color: #000;
+    --md-default-bg-color--light: #000;
+    --md-default-bg-color--lighter: #0b0b0f;
+    --md-default-bg-color--lightest: #17171f;
+    --md-default-fg-color: #fff;
+    --md-default-fg-color--light: #fff;
+    --md-typeset-color: #fff;
+    --md-typeset-a-color: #fff;
+    --md-primary-fg-color: #000;
+    --md-primary-bg-color: #fff;
+    --md-accent-fg-color: #bcaaff;
+    --md-code-bg-color: #15151a;
+    --md-code-fg-color: #fff;
+    --md-footer-bg-color: #000;
+    --md-footer-bg-color--dark: #000;
+}
+
+.md-typeset :is(p, li) > a:not(.md-button) {
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+}
+
+.wiki-hero {
+    clear: both;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1rem, 4vw, 2.5rem);
+    min-height: 20rem;
+    margin-block: 0.5rem 1rem;
+    padding: clamp(1.15rem, 5vw, 3.4rem);
+    border: 1px solid #282235;
+    border-radius: 0.9rem;
+    background: radial-gradient(ellipse at 90% 58%, #19102a 0%, #050508 55%, #000 85%);
+}
+
+.md-typeset .wiki-hero h1 {
+    margin: 0 0 0.55em;
+    color: #fff;
+    font-size: clamp(1.95rem, 5vw, 4rem);
+    line-height: 1.02;
+    font-weight: 750;
+    letter-spacing: -0.05em;
+}
+
+.wiki-hero__lead {
+    max-width: 30ch;
+    margin: 0;
+    font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+    line-height: 1.55;
+}
+
+.wiki-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.3rem;
+}
+
+.md-typeset .wiki-hero .md-button {
+    padding: 0.5em 0.95em;
+    border: 1px solid #575064;
+    border-radius: 1.5em;
+    color: #fff;
+    font-size: 0.75rem;
+}
+
+.md-typeset .wiki-hero .md-button--primary {
+    border-color: #8a6dcc;
+    background: linear-gradient(110deg, #3f266b, #23294c);
+}
+
+.md-typeset .wiki-hero .md-button:hover,
+.md-typeset .wiki-hero .md-button:focus-visible {
+    border-color: #bcaaff;
+    background: #33244f;
+    color: #fff;
+    box-shadow: 0 0 1rem #a481fd35;
+}
+
+.wiki-radar {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(100%, 16rem);
+    aspect-ratio: 1;
+    justify-self: center;
+    overflow: hidden;
+    border: 1px solid #bfa5ff24;
+    border-radius: 50%;
+    background: repeating-radial-gradient(circle, transparent 0 calc(14% - 1px), #bfa5ff28 14%, transparent calc(14% + 1px));
+}
+
+.wiki-radar::before {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: conic-gradient(from 85deg, transparent 0deg 302deg, #8995ff1c 323deg, #b594ff65 359deg, transparent);
+    content: "";
+}
+
+.wiki-radar img {
+    position: relative;
+    width: 52%;
+    height: auto;
+    filter: drop-shadow(0 0 1rem #b594ff45);
+}
+
+.md-typeset .wiki-links ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.md-typeset .wiki-links > ul > li {
+    margin: 0;
+}
+
+.md-typeset .wiki-links li a {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    height: 100%;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid #282235;
+    border-radius: 0.65rem;
+    background: #08080c;
+    color: #fff;
+    text-decoration: none;
+}
+
+.wiki-links img {
+    width: 1.2rem;
+    height: 1.2rem;
+    object-fit: contain;
+}
+
+.wiki-links a::after {
+    width: 0.35rem;
+    height: 0.35rem;
+    margin-left: auto;
+    border-top: 1px solid #bcaaff;
+    border-right: 1px solid #bcaaff;
+    background: linear-gradient(135deg, transparent 44%, #bcaaff 44% 56%, transparent 56%);
+    content: "";
+}
+
+.md-typeset .wiki-links a:hover,
+.md-typeset .wiki-links a:focus-visible {
+    border-color: #8064b8;
+    background: #151020;
+}
+
+@keyframes wiki-radar-sweep {
+    to { transform: rotate(1turn); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .wiki-radar::before {
+        animation: wiki-radar-sweep 4.5s ease-out;
+    }
+
+    .wiki-hero .md-button,
+    .wiki-links a {
+        transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+    }
+}
+
+@media (max-width: 42rem) {
+    .wiki-hero {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .wiki-radar {
+        width: min(100%, 9rem);
+    }
+
+    .md-typeset .wiki-links ul {
+        grid-template-columns: 1fr;
+    }
+}

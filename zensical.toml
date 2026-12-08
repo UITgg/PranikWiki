@@ -4,6 +4,7 @@ site_url = "https://ui2506.github.io/PranikGitBook/"
 repo_url = "https://github.com/ui2506/PranikGitBook"
 repo_name = "ui2506/PranikGitBook"
 edit_uri = "edit/zensical/docs/"
+extra_css = ["stylesheets/pranik.css"]
 nav = [
   { "О проекте" = "index.md" },
   { "NoRules" = [
@@ -12,11 +13,15 @@ nav = [
     { "XP-система" = [{ "XP система и магазин" = "norules/documentation/xp-sistema/xp-sistema-i-magazin.md" }, { "Игровой магазин" = "norules/documentation/xp-sistema/igrovoi-magazin.md" }, { "Достижения" = "norules/documentation/xp-sistema/dostizheniya.md" }] },
     { "Плагины сервера" = [{ "Отряды" = "norules/documentation/otryady.md" }, { "Выбор роли в начале раунда" = "norules/documentation/vybor-roli-v-nachale-raunda.md" }, { "Система отрядов" = "norules/documentation/sistema-otryadov.md" }, { "Кастомные предметы" = "norules/documentation/kastomnye-predmety.md" }, { "Взаимодействие выстрелом" = "norules/documentation/vzaimodeistvie-vystrelom.md" }, { "Чат-система" = "norules/documentation/chat-sistema.md" }, { "Остальное" = "norules/documentation/ostalnoe.md" }] },
   ] },
+  { "Последние изменения" = "changelog.md" },
 ]
 
 [project.theme]
 language = "ru"
 features = ["navigation.tabs", "navigation.indexes", "content.action.edit"]
+
+[project.theme.palette]
+scheme = "slate"
 
 [project.markdown_extensions.admonition]
 [project.markdown_extensions.attr_list]
