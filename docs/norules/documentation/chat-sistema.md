@@ -2,7 +2,7 @@
 
 На сервере доступен собственный внутриигровой текстовый чат.
 
-<div align="left"><figure><img src=".gitbook/assets/изображение.png" alt=""><figcaption></figcaption></figure></div>
+![Интерфейс чат-системы](assets/изображение.png)
 
 ### Как работает чат
 

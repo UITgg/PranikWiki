@@ -6,8 +6,8 @@
 
 ### Ссылки
 
-{% embed url="https://www.praniksl.com/rules/game/64370/" %}
+- [Правила NoRules](https://www.praniksl.com/rules/game/64370/)
 
-{% embed url="https://www.praniksl.com/donate/NoRules/" %}
+- [Донат NoRules](https://www.praniksl.com/donate/NoRules/)
 
-{% embed url="https://discord.com/invite/VuuTA2QQQC/" %}
+- [Discord](https://discord.com/invite/VuuTA2QQQC/)
